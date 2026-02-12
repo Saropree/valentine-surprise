@@ -127,10 +127,26 @@ function nextSlide(num){
 // Love notes
 const notes = [
 "You make my world brighter 🌎",
-"I fall for you every single day 💕",
-"Your smile is my favorite thing 😍",
-"Life is better with you ❤️"
-];
+"document.body.innerHTML = `
+<h2>Happy Valentine’s Day ❤️</h2>
+
+<p style="font-size:18px;line-height:1.6;text-align:center;">
+<b>My Love,</b><br><br>
+
+As you read this message, I want you to feel even a small part of what my heart feels every single day. 
+You are my safe place, my laughter, my strength, and my greatest blessing.<br><br>
+
+Every memory we’ve created together — the smiles, the silly moments, the quiet nights, the big dreams — 
+lives forever in my heart. Today, I want to remind you that choosing you was the best decision of my life, 
+and I would choose you again in every lifetime.<br><br>
+
+I’ve added some of our favorite memories here — photos and videos that tell our story better than words ever could. 
+Each one holds a piece of my love for you 💕 Pause, smile, and relive them… because every moment with you is my favorite.<br><br>
+
+Thank you for being the amazing husband you are — loving me, supporting me, and walking beside me through everything. 
+I’m so grateful to have you in my life 😍
+</p>
+`;
 document.getElementById("loveNote").innerText =
 notes[Math.floor(Math.random()*notes.length)];
 
